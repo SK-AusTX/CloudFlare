@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Search Follow-Up</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="label">Job Search Activity Center</p>
+      <h1>Job Search Follow-Up</h1>
+      <p>See which applications need attention and log completed follow-ups.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="demo">Fictional demo data only <span id="mode"></span></p>
+    <div class="layout">
+      <section class="panel" aria-labelledby="chat-heading">
+        <h2 id="chat-heading">Follow-up chat</h2>
+        <div id="messages" role="log" aria-label="Conversation">
+          <p class="message">Ask about due dates or tell me which follow-up you completed.</p>
+        </div>
+        <div id="pending" hidden></div>
+        <div id="examples" aria-label="Example prompts">
+          <button type="button">Which applications need a follow-up in the next seven days?</button>
+          <button type="button">I followed up with JS-101 today.</button>
+        </div>
+        <form id="chat">
+          <label for="message">Your message</label>
+          <div class="input-row">
+            <input id="message" name="message" maxlength="500" required autocomplete="off">
+            <button type="submit">Send</button>
+          </div>
+        </form>
+        <p id="error" role="alert"></p>
+      </section>
+      <section class="panel" aria-labelledby="records-heading">
+        <h2 id="records-heading">Application tracker</h2>
+        <p id="counts" aria-live="polite">Loading applications…</p>
+        <ul id="records" class="records"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

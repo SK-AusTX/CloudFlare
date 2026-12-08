@@ -1,0 +1,42 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172829;
+  background: #edf2ef;
+  line-height: 1.5;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(74rem, calc(100% - 2rem)); margin: 0 auto; }
+header { padding: 2.3rem 0 1.8rem; color: #f0faf5; background: #183b35; }
+header p { margin: .3rem 0; }
+.label { color: #b7ddc8; font-size: .9rem; font-weight: 650; letter-spacing: .04em; }
+h1 { margin: .25rem 0; font-size: clamp(1.9rem, 5vw, 3.15rem); line-height: 1.12; }
+h2 { margin: 0 0 .6rem; font-size: 1.25rem; }
+.demo { font-size: .9rem; color: #425856; }
+.demo span:not(:empty)::before { content: " · "; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1rem; padding-bottom: 2rem; align-items: start; }
+.panel { padding: 1.25rem; border: 1px solid #bdcbc3; border-radius: .75rem; background: white; }
+#messages { max-height: 26rem; overflow: auto; }
+.message { overflow-wrap: anywhere; margin: .6rem 0; padding: .7rem .85rem; border-radius: .5rem; background: #edf4ef; }
+.message.user { background: #e4edf5; margin-left: 1rem; }
+.message ul { margin-block: .5rem 0; padding-left: 1.15rem; }
+#examples { display: flex; flex-wrap: wrap; gap: .45rem; margin: .9rem 0; }
+button, input { font: inherit; border-radius: .4rem; }
+button { cursor: pointer; border: 1px solid #2b564b; padding: .4rem .75rem; font-weight: 600; background: #245b4d; color: white; }
+button:disabled { opacity: .6; cursor: wait; }
+#examples button { text-align: left; background: #fff; color: #245344; font-size: .85rem; }
+label { display: block; margin: .3rem 0; font-weight: 600; }
+.input-row { display: flex; gap: .5rem; }
+input { border: 1px solid #85958b; min-width: 0; flex: 1; padding: .42rem .55rem; }
+:focus-visible { outline: 3px solid #2f66a6; outline-offset: 2px; }
+#pending { margin: .7rem 0; border: 1px solid #9db3a5; padding: .7rem .85rem; border-radius: .5rem; }
+#pending p { margin: 0 0 .5rem; }
+#error { margin: .4rem 0 0; color: #98231c; }
+#counts { color: #425856; margin: 0 0 .5rem; font-size: .92rem; }
+.records { list-style: none; padding: 0; margin: 0; }
+.records li { border-top: 1px solid #dee7e0; padding: .7rem 0; font-size: .9rem; }
+.records li:last-child { padding-bottom: 0; }
+.records strong { display: block; font-size: .98rem; }
+.records span { display: block; color: #425856; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } }
